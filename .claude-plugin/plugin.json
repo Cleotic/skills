@@ -1,0 +1,11 @@
+{
+  "name": "cleotic",
+  "description": "Cleotic’s AI search skills for AI visibility, content, reputation and site work, with the Cleotic connector.",
+  "author": {
+    "name": "Cleotic",
+    "url": "https://cleotic.ai"
+  },
+  "homepage": "https://cleotic.ai/skills",
+  "repository": "https://github.com/cleotic/skills",
+  "privacyPolicyUrl": "https://cleotic.ai/privacy"
+}

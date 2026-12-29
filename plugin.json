@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cleotic",
+  "description": "Cleotic’s AI search skills for AI visibility, content, reputation and site work, with the Cleotic connector.",
+  "author": {
+    "name": "Cleotic",
+    "url": "https://cleotic.ai"
+  },
+  "homepage": "https://cleotic.ai/skills",
+  "repository": "https://github.com/cleotic/skills",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cleotic",
+        "shortDescription": "See how AI answers talk about your brand.",
+        "longDescription": "Track how ChatGPT, Claude, Gemini and Google’s AI answers name, rank and cite your brand, then work on what they get wrong. Skills cover AI visibility, content, reputation and site readiness. Needs a Cleotic account; a few skills run on web search alone.",
+        "developerName": "Cleotic",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://cleotic.ai",
+        "privacyPolicyURL": "https://cleotic.ai/privacy",
+        "defaultPrompt": [
+          "How visible is my brand in AI answers this week?",
+          "Which sites do AI assistants cite instead of us?",
+          "What should we fix on our site so AI can read it?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

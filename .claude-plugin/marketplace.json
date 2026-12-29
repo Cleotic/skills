@@ -1,0 +1,14 @@
+{
+  "name": "cleotic",
+  "owner": {
+    "name": "Cleotic",
+    "url": "https://cleotic.ai"
+  },
+  "plugins": [
+    {
+      "name": "cleotic",
+      "source": "./",
+      "description": "Cleotic’s AI search skills for AI visibility, content, reputation and site work, with the Cleotic connector."
+    }
+  ]
+}

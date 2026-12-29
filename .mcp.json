@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cleotic": {
+      "type": "http",
+      "url": "https://mcp.cleotic.ai"
+    }
+  }
+}
