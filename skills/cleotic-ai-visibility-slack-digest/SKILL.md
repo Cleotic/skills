@@ -25,7 +25,7 @@ A short AI search digest in your team's Slack channel every week, with what chan
   - Meanwhile, offer `cleotic-check-ai-visibility`, which needs no account.
 - Start with list_brands to resolve the brand. Every call runs with the user’s Cleotic role and brand access.
 - Check the data before you read it. If fewer models are collecting than the brand expects, name the missing model first; its gap isn’t a drop.
-- These skills are edition aca7f2bb. If list_brands returns another `skills_edition`, tell the user once, after your answer, that they can update them: https://cleotic.ai/skills/install#update.
+- These skills are edition 3acf5f10. If list_brands returns another `skills_edition`, tell the user once, after your answer, that they can update them: https://cleotic.ai/skills/install#update.
 - Optional: the Slack connector, for the steps that name it. Without it, skip those steps and say what’s missing.
 - Cost: Free.
 - This skill can change things. Ask before every write, and pass a fresh idempotency_key for each.

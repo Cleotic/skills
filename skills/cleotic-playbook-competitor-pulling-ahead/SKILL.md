@@ -13,7 +13,7 @@ See which engines prefer them and why, then go after the sources that cite them 
   - If you can add an MCP server yourself, offer to add it. Otherwise give the steps for this assistant from https://cleotic.ai/skills/install.
   - If they have no Cleotic account, they sign up when they sign in to connect. That gives them a workspace with a 14-day trial and no card. If a tool then asks them to accept Cleotic’s terms, give them the link it returns, then offer `start_brand_setup` to add their brand.
   - Meanwhile, offer `cleotic-check-ai-visibility`, which needs no account.
-- These skills are edition aca7f2bb. If list_brands returns another `skills_edition`, tell the user once, after your answer, that they can update them: https://cleotic.ai/skills/install#update.
+- These skills are edition 3acf5f10. If list_brands returns another `skills_edition`, tell the user once, after your answer, that they can update them: https://cleotic.ai/skills/install#update.
 
 ## Steps
 

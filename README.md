@@ -1,6 +1,6 @@
 # Cleotic AI search skills
 
-31 skills and 5 playbooks for AI visibility, content, reputation and site work. Most use the Cleotic connector (https://mcp.cleotic.ai); the ones that don’t run on your assistant’s web search.
+32 skills and 5 playbooks for AI visibility, content, reputation and site work. Most use the Cleotic connector (https://mcp.cleotic.ai); the ones that don’t run on your assistant’s web search.
 
 ## Install
 

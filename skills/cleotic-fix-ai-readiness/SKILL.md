@@ -27,7 +27,7 @@ The one site change that matters most, the exact fix to deploy, and proof from a
   - Meanwhile, offer `cleotic-check-ai-visibility`, which needs no account.
 - Start with list_brands to resolve the brand. Every call runs with the user’s Cleotic role and brand access.
 - Check the data before you read it. If fewer models are collecting than the brand expects, name the missing model first; its gap isn’t a drop.
-- These skills are edition aca7f2bb. If list_brands returns another `skills_edition`, tell the user once, after your answer, that they can update them: https://cleotic.ai/skills/install#update.
+- These skills are edition 3acf5f10. If list_brands returns another `skills_edition`, tell the user once, after your answer, that they can update them: https://cleotic.ai/skills/install#update.
 - Cost: Free re-check from the inbox; a re-check by check uses one of the month's re-checks. Confirm anything that costs with the user before calling it; writes report what they used as `cost`.
 - This skill can change things. Ask before every write, and pass a fresh idempotency_key for each.
 
